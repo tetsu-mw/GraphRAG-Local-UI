@@ -6,7 +6,7 @@ https://pypi.org/project/duckduckgo-search/
 
 from typing import Dict, List, Optional
 
-from langchain_core.pydantic_v1 import BaseModel, Extra, root_validator
+from pydantic import BaseModel, Extra, root_validator
 
 
 class DuckDuckGoSearchAPIWrapper(BaseModel):
